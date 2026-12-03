@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -20,15 +21,110 @@ section{padding:72px 0}.section-title{font-size:32px;margin:0 0 8px}.section-int
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px;display:flex;flex-direction:column;min-height:205px;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-4px);border-color:var(--accent)}.tag{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:bold}.project h3{margin:12px 0 5px;font-size:20px}.project p{color:var(--muted);font-size:14px;margin:0 0 20px}.project a{margin-top:auto;color:var(--accent);font-weight:bold;text-decoration:none}.project a span{padding-left:5px}
 .contact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}.contact p{color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
 @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{gap:14px}.hero{padding:75px 0}}
+.lang-btn{background:var(--panel);color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:8px 12px;font-weight:bold;cursor:pointer}.lang-btn:hover{background:var(--accent);color:#07121d}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="#home">BIRUK.</a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div></header>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">BIRUK.</a>
+<div class="navlinks">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<button class="lang-btn" id="languageToggle" type="button">አማርኛ</button>
+</div>
+</nav></div></header>
+
 <main>
-<section class="hero" id="home"><div class="wrap"><div class="eyebrow">Personal portfolio</div><h1>Hello, I'm<br>Biruk.</h1><p>I'm learning web development and building my skills with HTML. This portfolio brings together some of the projects and practice exercises I've created.</p><div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn secondary" href="#about">About me</a></div></div></section>
-<section id="about"><div class="wrap about"><div><div class="eyebrow">A little introduction</div><h2 class="section-title">About Me</h2><p>I'm a student interested in technology and web development. I enjoy learning how websites are made and practicing by creating small HTML pages. I'm continuing to improve and learn new things step by step.</p></div><div id="skills"><div class="eyebrow">What I'm learning</div><h2 class="section-title">Skills</h2><div class="skills"><span class="skill">HTML</span><span class="skill">Web page structure</span><span class="skill">HTML forms</span><span class="skill">Tables & lists</span><span class="skill">Links & images</span><span class="skill">CSS basics</span></div></div></div></section>
-<section id="projects"><div class="wrap"><div class="eyebrow">My work</div><h2 class="section-title">HTML Projects</h2><p class="section-intro">A collection of my HTML practice pages. Select a project to open it.</p><div class="grid"><article class="project"><div class="tag">TABLES</div><h3>Adding a Table</h3><p>Create and display a table with rows and columns.</p><a href="projects/addingtable.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">TABLES</div><h3>Table Example</h3><p>Practice table structure with table sections.</p><a href="projects/tables.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">LISTS</div><h3>Ordered List</h3><p>Show items in an ordered HTML list.</p><a href="projects/orderedlist.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">FORMS</div><h3>Checkboxes</h3><p>Select more than one option using checkboxes.</p><a href="projects/checkingbox.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">FORMS</div><h3>Radio Buttons</h3><p>Choose one option using radio buttons.</p><a href="projects/radiobuttom.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">FORMS</div><h3>HTML Forms</h3><p>Explore HTML input types and form controls.</p><a href="projects/creatingform with action.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">FORMS</div><h3>Dropdown Menu</h3><p>Choose an option from a dropdown menu.</p><a href="projects/menu.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">DESIGN</div><h3>Background Image</h3><p>Use an image as a webpage background.</p><a href="projects/background.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">DESIGN</div><h3>Background Color</h3><p>Change the background color of a webpage.</p><a href="projects/backgroundcolor.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">BASICS</div><h3>HTML Headings</h3><p>Practice the six HTML heading levels.</p><a href="projects/heading.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">BASICS</div><h3>Links &amp; Images</h3><p>Add links and images to a webpage.</p><a href="projects/links.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article><article class="project"><div class="tag">BASICS</div><h3>Frames Example</h3><p>Explore a frames-related HTML example.</p><a href="projects/FRAMES.HTML" target="_blank" rel="noopener">Open project <span>↗</span></a></article></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div class="eyebrow">Get in touch</div><h2 class="section-title">Contact</h2><p>Want to see more of my work? Visit my GitHub profile.</p><a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">Find me on GitHub ↗</a></div></div></section>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Personal portfolio</div>
+<h1>Hello, I'm<br>Biruk.</h1>
+<p>I'm learning web development and building my skills with HTML. This portfolio brings together some of the projects and practice exercises I've created.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn secondary" href="#about">About me</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">A little introduction</div><h2 class="section-title">About Me</h2>
+<p>I'm a student interested in technology and web development. I enjoy learning how websites are made and practicing by creating small HTML pages. I'm continuing to improve and learn new things step by step.</p></div>
+<div id="skills"><div class="eyebrow">What I'm learning</div><h2 class="section-title">Skills</h2>
+<div class="skills"><span class="skill">HTML</span><span class="skill">Web page structure</span><span class="skill">HTML forms</span><span class="skill">Tables & lists</span><span class="skill">Links & images</span><span class="skill">CSS basics</span></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="eyebrow">My work</div><h2 class="section-title">HTML Projects</h2>
+<p class="section-intro">A collection of my HTML practice pages. Select a project to open it.</p>
+<div class="grid">
+<article class="project"><div class="tag">TABLES</div><h3>Adding a Table</h3><p>Create and display a table with rows and columns.</p><a href="projects/addingtable.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">TABLES</div><h3>Table Example</h3><p>Practice table structure with table sections.</p><a href="projects/tables.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">LISTS</div><h3>Ordered List</h3><p>Show items in an ordered HTML list.</p><a href="projects/orderedlist.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">FORMS</div><h3>Checkboxes</h3><p>Select more than one option using checkboxes.</p><a href="projects/checkingbox.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">FORMS</div><h3>Radio Buttons</h3><p>Choose one option using radio buttons.</p><a href="projects/radiobuttom.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">FORMS</div><h3>HTML Forms</h3><p>Explore HTML input types and form controls.</p><a href="projects/creatingform with action.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">FORMS</div><h3>Dropdown Menu</h3><p>Choose an option from a dropdown menu.</p><a href="projects/menu.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">DESIGN</div><h3>Background Image</h3><p>Use an image as a webpage background.</p><a href="projects/background.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">DESIGN</div><h3>Background Color</h3><p>Change the background color of a webpage.</p><a href="projects/backgroundcolor.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">BASICS</div><h3>HTML Headings</h3><p>Practice the six HTML heading levels.</p><a href="projects/heading.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">BASICS</div><h3>Links &amp; Images</h3><p>Add links and images to a webpage.</p><a href="projects/links.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+<article class="project"><div class="tag">BASICS</div><h3>Frames Example</h3><p>Explore a frames-related HTML example.</p><a href="projects/FRAMES.HTML" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<div class="eyebrow">Get in touch</div><h2 class="section-title">Contact</h2>
+<p>Want to see more of my work? Visit my GitHub profile.</p>
+<a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">Find me on GitHub ↗</a>
+</div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Biruk. Built with HTML and CSS.</div></footer>
-</body></html>
+
+<script>
+const translations = {
+"About":"ስለ እኔ","Skills":"ክህሎቶች","Projects":"ፕሮጀክቶች","Contact":"አድራሻ",
+"Personal portfolio":"የግል ፖርትፎሊዮ",
+"Hello, I'm<br>Biruk.":"ሰላም፣ እኔ<br>ብሩክ ነኝ።",
+"I'm learning web development and building my skills with HTML. This portfolio brings together some of the projects and practice exercises I've created.":"የድረ-ገጽ ልማትን እየተማርኩ ነው፣ በHTMLም ያለኝን ክህሎት እያዳበርኩ ነው። ይህ ፖርትፎሊዮ የሰራኋቸውን ፕሮጀክቶችና የልምምድ ስራዎች ያሳያል።",
+"Explore my projects":"ፕሮጀክቶቼን ይመልከቱ","About me":"ስለ እኔ",
+"A little introduction":"አጭር መግቢያ","About Me":"ስለ እኔ",
+"I'm a student interested in technology and web development. I enjoy learning how websites are made and practicing by creating small HTML pages. I'm continuing to improve and learn new things step by step.":"ለቴክኖሎጂና ለድረ-ገጽ ልማት ፍላጎት ያለኝ ተማሪ ነኝ። ድረ-ገጾች እንዴት እንደሚሰሩ መማርና ትንንሽ የHTML ገጾችን በመስራት መለማመድ እወዳለሁ። በየደረጃው እየተሻሻልኩ አዳዲስ ነገሮችን መማሬን እቀጥላለሁ።",
+"What I'm learning":"እየተማርኩ ያለሁት",
+"HTML Projects":"የHTML ፕሮጀክቶች","My work":"ስራዎቼ",
+"A collection of my HTML practice pages. Select a project to open it.":"የHTML ልምምድ ገጾቼ ስብስብ ነው። ለመክፈት ፕሮጀክት ይምረጡ።",
+"Adding a Table":"ሰንጠረዥ መጨመር","Create and display a table with rows and columns.":"ረድፎችና አምዶች ያሉትን ሰንጠረዥ መፍጠርና ማሳየት።",
+"Table Example":"የሰንጠረዥ ምሳሌ","Practice table structure with table sections.":"የሰንጠረዥ ክፍሎችን አወቃቀር መለማመድ።",
+"Ordered List":"ቅደም ተከተል ያለው ዝርዝር","Show items in an ordered HTML list.":"ነገሮችን በቅደም ተከተል ባለው HTML ዝርዝር ማሳየት።",
+"Checkboxes":"የምልክት ሳጥኖች","Select more than one option using checkboxes.":"የምልክት ሳጥኖችን በመጠቀም ከአንድ በላይ አማራጭ መምረጥ።",
+"Radio Buttons":"የሬዲዮ ቁልፎች","Choose one option using radio buttons.":"የሬዲዮ ቁልፎችን በመጠቀም አንድ አማራጭ መምረጥ።",
+"HTML Forms":"የHTML ቅጾች","Explore HTML input types and form controls.":"የHTML የግቤት አይነቶችንና የቅጽ መቆጣጠሪያዎችን መመርመር።",
+"Dropdown Menu":"ተቆልቋይ ምናሌ","Choose an option from a dropdown menu.":"ከተቆልቋይ ምናሌ አንድ አማራጭ መምረጥ።",
+"Background Image":"የጀርባ ምስል","Use an image as a webpage background.":"ምስልን እንደ ድረ-ገጽ ጀርባ መጠቀም።",
+"Background Color":"የጀርባ ቀለም","Change the background color of a webpage.":"የድረ-ገጽን የጀርባ ቀለም መቀየር።",
+"HTML Headings":"የHTML ርዕሶች","Practice the six HTML heading levels.":"ስድሱን የHTML የርዕስ ደረጃዎች መለማመድ።",
+"Links &amp; Images":"ሊንኮችና ምስሎች","Add links and images to a webpage.":"ወደ ድረ-ገጽ ሊንኮችና ምስሎች መጨመር።",
+"Frames Example":"የፍሬም ምሳሌ","Explore a frames-related HTML example.":"ከHTML ፍሬሞች ጋር የተያያዘ ምሳሌ መመልከት።",
+"Open project <span>↗</span>":"ፕሮጀክቱን ክፈት <span>↗</span>",
+"Get in touch":"ያግኙኝ","Want to see more of my work? Visit my GitHub profile.":"ተጨማሪ ስራዎቼን ማየት ይፈልጋሉ? የGitHub ፕሮፋይሌን ይጎብኙ።",
+"Find me on GitHub ↗":"በGitHub ላይ ያግኙኝ ↗",
+"© 2026 Biruk. Built with HTML and CSS.":"© 2026 ብሩክ። በHTML እና CSS የተሰራ።"
+};
+
+const originals = new Map();
+document.querySelectorAll("body *").forEach((el) => {
+  if (el.children.length === 0) originals.set(el, el.innerHTML);
+  else if (el.tagName === "H1") originals.set(el, el.innerHTML);
+});
+
+let language = "en";
+const toggle = document.getElementById("languageToggle");
+
+toggle.addEventListener("click", () => {
+  language = language === "en" ? "am" : "en";
+
+  originals.forEach((english, element) => {
+    element.innerHTML = language === "am"
+      ? (translations[english] || english)
+      : english;
+  });
+
+  document.documentElement.lang = language === "am" ? "am" : "en";
+  toggle.textContent = language === "en" ? "አማርኛ" : "English";
+});
+</script>
+</body>
+</html>
