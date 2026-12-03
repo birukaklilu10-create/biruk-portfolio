@@ -1,17 +1,17 @@
 # Biruk Portfolio
 
-A personal portfolio website showcasing beginner HTML practice projects.
+Welcome to my personal portfolio.
 
-## Files
-- `index.html` — main portfolio homepage
-- `projects/` — original HTML practice pages and the desert image used by them
+I am a student from Gondar, Ethiopia, learning web development.
 
-## View locally
-Open `index.html` in a web browser.
+## Skills
+- HTML
+- HTML Tables
+- HTML Forms
+- Basic CSS
 
-## Publish with GitHub Pages
-1. Upload all files and folders in this project to the root of a GitHub repository.
-2. Open the repository's **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then save.
-5. Wait for GitHub Pages to publish the site.
+## Projects
+My HTML practice projects are available in the projects folder.
+
+## GitHub Pages
+This portfolio is published using GitHub Pages.
