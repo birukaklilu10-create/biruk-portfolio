@@ -1,130 +1,430 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Biruk's personal portfolio and HTML practice projects.">
-<title>Biruk | Personal Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biruk Aklilu | Portfolio</title>
+
 <style>
-:root{--bg:#0b1020;--panel:#121a2d;--text:#edf2ff;--muted:#aab5ce;--accent:#6ee7d2;--line:#26324b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
-a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;background:#0b1020ed;border-bottom:1px solid var(--line);z-index:5;backdrop-filter:blur(10px)}
-nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:3px;font-size:21px;color:var(--accent);text-decoration:none}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
-.hero{padding:100px 0 90px;background:radial-gradient(ellipse at 80% 20%,#1d4560 0,transparent 42%),linear-gradient(135deg,#101a31,#0b1020)}
-.eyebrow{color:var(--accent);font-size:13px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin:18px 0}.hero p{max-width:650px;color:var(--muted);font-size:18px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;border:1px solid var(--accent)}.primary{background:var(--accent);color:#07121d}.secondary{color:var(--accent)}
-section{padding:72px 0}.section-title{font-size:32px;margin:0 0 8px}.section-intro{color:var(--muted);margin:0 0 28px}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}.about p{color:var(--muted);margin-top:0}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{border:1px solid var(--line);background:var(--panel);padding:9px 14px;border-radius:7px;color:#dce7fb}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px;display:flex;flex-direction:column;min-height:205px;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-4px);border-color:var(--accent)}.tag{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:bold}.project h3{margin:12px 0 5px;font-size:20px}.project p{color:var(--muted);font-size:14px;margin:0 0 20px}.project a{margin-top:auto;color:var(--accent);font-weight:bold;text-decoration:none}.project a span{padding-left:5px}
-.contact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}.contact p{color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{gap:14px}.hero{padding:75px 0}}
-.lang-btn{background:var(--panel);color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:8px 12px;font-weight:bold;cursor:pointer}.lang-btn:hover{background:var(--accent);color:#07121d}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #263248;
+    line-height: 1.7;
+}
+
+/* LANGUAGE SWITCH */
+
+input[name="language"] {
+    display: none;
+}
+
+.english-content,
+.amharic-content {
+    display: none;
+}
+
+#english:checked ~ .english-content {
+    display: block;
+}
+
+#amharic:checked ~ .amharic-content {
+    display: block;
+}
+
+/* HEADER */
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #55c2ff;
+}
+
+.language {
+    display: flex;
+    gap: 10px;
+}
+
+.language label {
+    cursor: pointer;
+    padding: 7px 16px;
+    border: 1px solid #55c2ff;
+    border-radius: 20px;
+}
+
+#english:checked ~ header label[for="english"],
+#amharic:checked ~ header label[for="amharic"] {
+    background: #55c2ff;
+    color: #101d35;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: white;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263248;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #168bc8;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #101d35, #174d75);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.profile {
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #55c2ff;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #dceafa;
+    font-size: 17px;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 11px 25px;
+    background: #55c2ff;
+    color: #101d35;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTENT SECTIONS */
+
+section {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #0000000c;
+}
+
+section h2 {
+    color: #174d75;
+    border-bottom: 2px solid #55c2ff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e5f4ff;
+    color: #174d75;
+    padding: 9px 18px;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+
+.project {
+    background: #f3f5f9;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.project h3 {
+    color: #174d75;
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
+
 </style>
 </head>
+
 <body>
-<header><div class="wrap"><nav>
-<a class="brand" href="#home">BIRUK.</a>
-<div class="navlinks">
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-<button class="lang-btn" id="languageToggle" type="button">አማርኛ</button>
+
+<input type="radio" name="language" id="english" checked>
+<input type="radio" name="language" id="amharic">
+
+<header>
+    <h2>Biruk's Portfolio</h2>
+
+    <div class="language">
+        <label for="english">English</label>
+        <label for="amharic">አማርኛ</label>
+    </div>
+</header>
+
+<!-- ENGLISH VERSION -->
+
+<div class="english-content">
+
+<nav>
+    <a href="#about-en">About</a>
+    <a href="#skills-en">Skills</a>
+    <a href="#education-en">Education</a>
+    <a href="#projects-en">Projects</a>
+</nav>
+
+<div class="hero">
+
+    <img src="profile.png" alt="Profile Picture" class="profile">
+
+    <h1>Hello, I'm Biruk Aklilu</h1>
+
+    <p>Student | Beginner Web Developer | Technology Enthusiast</p>
+
+    <a href="#about-en">Explore My Portfolio</a>
+
 </div>
-</nav></div></header>
 
-<main>
-<section class="hero" id="home"><div class="wrap">
-<div class="eyebrow">Personal portfolio</div>
-<h1>Hello, I'm<br>Biruk.</h1>
-<p>I'm learning web development and building my skills with HTML. This portfolio brings together some of the projects and practice exercises I've created.</p>
-<div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn secondary" href="#about">About me</a></div>
-</div></section>
+<section id="about-en">
+    <h2>About Me</h2>
 
-<section id="about"><div class="wrap about">
-<div><div class="eyebrow">A little introduction</div><h2 class="section-title">About Me</h2>
-<p>I'm a student interested in technology and web development. I enjoy learning how websites are made and practicing by creating small HTML pages. I'm continuing to improve and learn new things step by step.</p></div>
-<div id="skills"><div class="eyebrow">What I'm learning</div><h2 class="section-title">Skills</h2>
-<div class="skills"><span class="skill">HTML</span><span class="skill">Web page structure</span><span class="skill">HTML forms</span><span class="skill">Tables & lists</span><span class="skill">Links & images</span><span class="skill">CSS basics</span></div>
-</div></div></section>
+    <p>
+        My name is Biruk Aklilu. I am a student from
+        Gondar, Ethiopia. I am interested in technology,
+        computers and web development.
 
-<section id="projects"><div class="wrap">
-<div class="eyebrow">My work</div><h2 class="section-title">HTML Projects</h2>
-<p class="section-intro">A collection of my HTML practice pages. Select a project to open it.</p>
-<div class="grid">
-<article class="project"><div class="tag">TABLES</div><h3>Adding a Table</h3><p>Create and display a table with rows and columns.</p><a href="projects/addingtable.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">TABLES</div><h3>Table Example</h3><p>Practice table structure with table sections.</p><a href="projects/tables.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">LISTS</div><h3>Ordered List</h3><p>Show items in an ordered HTML list.</p><a href="projects/orderedlist.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">FORMS</div><h3>Checkboxes</h3><p>Select more than one option using checkboxes.</p><a href="projects/checkingbox.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">FORMS</div><h3>Radio Buttons</h3><p>Choose one option using radio buttons.</p><a href="projects/radiobuttom.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">FORMS</div><h3>HTML Forms</h3><p>Explore HTML input types and form controls.</p><a href="projects/creatingform with action.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">FORMS</div><h3>Dropdown Menu</h3><p>Choose an option from a dropdown menu.</p><a href="projects/menu.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">DESIGN</div><h3>Background Image</h3><p>Use an image as a webpage background.</p><a href="projects/background.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">DESIGN</div><h3>Background Color</h3><p>Change the background color of a webpage.</p><a href="projects/backgroundcolor.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">BASICS</div><h3>HTML Headings</h3><p>Practice the six HTML heading levels.</p><a href="projects/heading.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">BASICS</div><h3>Links &amp; Images</h3><p>Add links and images to a webpage.</p><a href="projects/links.html" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-<article class="project"><div class="tag">BASICS</div><h3>Frames Example</h3><p>Explore a frames-related HTML example.</p><a href="projects/FRAMES.HTML" target="_blank" rel="noopener">Open project <span>↗</span></a></article>
-</div></div></section>
+        I enjoy learning new skills and exploring
+        how websites are created. My goal is to improve
+        my knowledge and become a skilled software
+        developer in the future.
+    </p>
+</section>
 
-<section id="contact"><div class="wrap"><div class="contact">
-<div class="eyebrow">Get in touch</div><h2 class="section-title">Contact</h2>
-<p>Want to see more of my work? Visit my GitHub profile.</p>
-<a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">Find me on GitHub ↗</a>
-</div></div></section>
-</main>
-<footer><div class="wrap">© 2026 Biruk. Built with HTML and CSS.</div></footer>
+<section id="skills-en">
+    <h2>My Skills</h2>
 
-<script>
-const translations = {
-"About":"ስለ እኔ","Skills":"ክህሎቶች","Projects":"ፕሮጀክቶች","Contact":"አድራሻ",
-"Personal portfolio":"የግል ፖርትፎሊዮ",
-"Hello, I'm<br>Biruk.":"ሰላም፣ እኔ<br>ብሩክ ነኝ።",
-"I'm learning web development and building my skills with HTML. This portfolio brings together some of the projects and practice exercises I've created.":"የድረ-ገጽ ልማትን እየተማርኩ ነው፣ በHTMLም ያለኝን ክህሎት እያዳበርኩ ነው። ይህ ፖርትፎሊዮ የሰራኋቸውን ፕሮጀክቶችና የልምምድ ስራዎች ያሳያል።",
-"Explore my projects":"ፕሮጀክቶቼን ይመልከቱ","About me":"ስለ እኔ",
-"A little introduction":"አጭር መግቢያ","About Me":"ስለ እኔ",
-"I'm a student interested in technology and web development. I enjoy learning how websites are made and practicing by creating small HTML pages. I'm continuing to improve and learn new things step by step.":"ለቴክኖሎጂና ለድረ-ገጽ ልማት ፍላጎት ያለኝ ተማሪ ነኝ። ድረ-ገጾች እንዴት እንደሚሰሩ መማርና ትንንሽ የHTML ገጾችን በመስራት መለማመድ እወዳለሁ። በየደረጃው እየተሻሻልኩ አዳዲስ ነገሮችን መማሬን እቀጥላለሁ።",
-"What I'm learning":"እየተማርኩ ያለሁት",
-"HTML Projects":"የHTML ፕሮጀክቶች","My work":"ስራዎቼ",
-"A collection of my HTML practice pages. Select a project to open it.":"የHTML ልምምድ ገጾቼ ስብስብ ነው። ለመክፈት ፕሮጀክት ይምረጡ።",
-"Adding a Table":"ሰንጠረዥ መጨመር","Create and display a table with rows and columns.":"ረድፎችና አምዶች ያሉትን ሰንጠረዥ መፍጠርና ማሳየት።",
-"Table Example":"የሰንጠረዥ ምሳሌ","Practice table structure with table sections.":"የሰንጠረዥ ክፍሎችን አወቃቀር መለማመድ።",
-"Ordered List":"ቅደም ተከተል ያለው ዝርዝር","Show items in an ordered HTML list.":"ነገሮችን በቅደም ተከተል ባለው HTML ዝርዝር ማሳየት።",
-"Checkboxes":"የምልክት ሳጥኖች","Select more than one option using checkboxes.":"የምልክት ሳጥኖችን በመጠቀም ከአንድ በላይ አማራጭ መምረጥ።",
-"Radio Buttons":"የሬዲዮ ቁልፎች","Choose one option using radio buttons.":"የሬዲዮ ቁልፎችን በመጠቀም አንድ አማራጭ መምረጥ።",
-"HTML Forms":"የHTML ቅጾች","Explore HTML input types and form controls.":"የHTML የግቤት አይነቶችንና የቅጽ መቆጣጠሪያዎችን መመርመር።",
-"Dropdown Menu":"ተቆልቋይ ምናሌ","Choose an option from a dropdown menu.":"ከተቆልቋይ ምናሌ አንድ አማራጭ መምረጥ።",
-"Background Image":"የጀርባ ምስል","Use an image as a webpage background.":"ምስልን እንደ ድረ-ገጽ ጀርባ መጠቀም።",
-"Background Color":"የጀርባ ቀለም","Change the background color of a webpage.":"የድረ-ገጽን የጀርባ ቀለም መቀየር።",
-"HTML Headings":"የHTML ርዕሶች","Practice the six HTML heading levels.":"ስድሱን የHTML የርዕስ ደረጃዎች መለማመድ።",
-"Links &amp; Images":"ሊንኮችና ምስሎች","Add links and images to a webpage.":"ወደ ድረ-ገጽ ሊንኮችና ምስሎች መጨመር።",
-"Frames Example":"የፍሬም ምሳሌ","Explore a frames-related HTML example.":"ከHTML ፍሬሞች ጋር የተያያዘ ምሳሌ መመልከት።",
-"Open project <span>↗</span>":"ፕሮጀክቱን ክፈት <span>↗</span>",
-"Get in touch":"ያግኙኝ","Want to see more of my work? Visit my GitHub profile.":"ተጨማሪ ስራዎቼን ማየት ይፈልጋሉ? የGitHub ፕሮፋይሌን ይጎብኙ።",
-"Find me on GitHub ↗":"በGitHub ላይ ያግኙኝ ↗",
-"© 2026 Biruk. Built with HTML and CSS.":"© 2026 ብሩክ። በHTML እና CSS የተሰራ።"
-};
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>Microsoft Word</span>
+        <span>Microsoft PowerPoint</span>
+    </div>
+</section>
 
-const originals = new Map();
-document.querySelectorAll("body *").forEach((el) => {
-  if (el.children.length === 0) originals.set(el, el.innerHTML);
-  else if (el.tagName === "H1") originals.set(el, el.innerHTML);
-});
+<section id="education-en">
+    <h2>Education</h2>
 
-let language = "en";
-const toggle = document.getElementById("languageToggle");
+    <p>
+        I am currently continuing my secondary education.
+        I am developing my knowledge in computer studies
+        and digital technology.
+    </p>
+</section>
 
-toggle.addEventListener("click", () => {
-  language = language === "en" ? "am" : "en";
+<section id="projects-en">
+    <h2>My Projects</h2>
 
-  originals.forEach((english, element) => {
-    element.innerHTML = language === "am"
-      ? (translations[english] || english)
-      : english;
-  });
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A personal website created using HTML and CSS
+            to introduce myself and present my work.
+        </p>
+    </div>
 
-  document.documentElement.lang = language === "am" ? "am" : "en";
-  toggle.textContent = language === "en" ? "አማርኛ" : "English";
-});
-</script>
+    <div class="project">
+        <h3>HTML Practice Projects</h3>
+        <p>
+            Practice webpages involving tables, forms,
+            lists, backgrounds and other HTML elements.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Digital Skills Projects</h3>
+        <p>
+            School activities involving documents,
+            spreadsheets and presentations.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Biruk Aklilu | Personal Portfolio</p>
+</footer>
+
+</div>
+
+
+<!-- AMHARIC VERSION -->
+
+<div class="amharic-content">
+
+<nav>
+    <a href="#about-am">ስለ እኔ</a>
+    <a href="#skills-am">ክህሎቶች</a>
+    <a href="#education-am">ትምህርት</a>
+    <a href="#projects-am">ፕሮጀክቶች</a>
+</nav>
+
+<div class="hero">
+
+    <img src="profile.png" alt="የመገለጫ ፎቶ" class="profile">
+
+    <h1>ሰላም፣ እኔ ቢሩክ አክሊሉ ነኝ</h1>
+
+    <p>ተማሪ | ጀማሪ የድረ-ገጽ አዘጋጅ | የቴክኖሎጂ ፍላጎት ያለኝ</p>
+
+    <a href="#about-am">ፖርትፎሊዮዬን ይመልከቱ</a>
+
+</div>
+
+<section id="about-am">
+    <h2>ስለ እኔ</h2>
+
+    <p>
+        ስሜ ቢሩክ አክሊሉ ነው።
+        ከኢትዮጵያ ጎንደር የመጣሁ ተማሪ ነኝ።
+        ለቴክኖሎጂ፣ ለኮምፒውተር እና ለድረ-ገጽ
+        አዘገጃጀት ፍላጎት አለኝ።
+
+        አዳዲስ ክህሎቶችን መማር እወዳለሁ።
+        ወደፊት የተካነ የሶፍትዌር አዘጋጅ
+        መሆን የወደፊት ግቤ ነው።
+    </p>
+</section>
+
+<section id="skills-am">
+    <h2>ክህሎቶቼ</h2>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>Microsoft Word</span>
+        <span>Microsoft PowerPoint</span>
+    </div>
+</section>
+
+<section id="education-am">
+    <h2>ትምህርት</h2>
+
+    <p>
+        በአሁኑ ጊዜ የሁለተኛ ደረጃ ትምህርቴን
+        እየተማርኩ ነው።
+        በኮምፒውተር እና በዲጂታል ቴክኖሎጂ
+        ያለኝን እውቀት እያሳደግኩ ነው።
+    </p>
+</section>
+
+<section id="projects-am">
+    <h2>ፕሮጀክቶቼ</h2>
+
+    <div class="project">
+        <h3>የግል ፖርትፎሊዮ ድረ-ገጽ</h3>
+        <p>
+            ስለ ራሴ እና ሥራዎቼ ለማስተዋወቅ
+            በHTML እና CSS የሠራሁት ድረ-ገጽ።
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>የHTML ልምምድ ፕሮጀክቶች</h3>
+        <p>
+            ሰንጠረዦችን፣ ቅጾችን፣ ዝርዝሮችን
+            እና ሌሎች የHTML ክፍሎችን የያዙ ድረ-ገጾች።
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>የዲጂታል ክህሎት ፕሮጀክቶች</h3>
+        <p>
+            የጽሑፍ ሰነዶችን፣ የስሌት ሰንጠረዦችን
+            እና የዝግጅት ማቅረቢያዎችን የያዙ
+            የትምህርት ሥራዎች።
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 ቢሩክ አክሊሉ | የግል ፖርትፎሊዮ</p>
+</footer>
+
+</div>
+
 </body>
 </html>
